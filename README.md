@@ -1,50 +1,84 @@
-# Welcome to your Expo app 👋
+# 🍱 Food Companion – Smart Leftover Food Redistribution Platform
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Food Companion is a community-driven platform designed to reduce food wastage by connecting food donors with nearby people, NGOs, and volunteers. The application allows users to post leftover food details, share live locations, and notify nearby recipients for quick collection and distribution.
 
-## Get started
+---
 
-1. Install dependencies
+## 🌟 Features
 
-   ```bash
-   npm install
-   ```
+### 🍽 Food Donation Management
+- Post leftover food details
+- Upload food images
+- Add quantity and description
+- Specify pickup availability time
 
-2. Start the app
+### 📍 Live Location Tracking
+- Share real-time donation location
+- Map integration for navigation
+- Location-based food discovery
 
-   ```bash
-   npx expo start
-   ```
+### 🔔 Smart Notifications
+- Notify users within a specified radius
+- Instant food availability alerts
+- Real-time updates for new donations
 
-In the output, you'll find options to open the app in a
+### 🤝 Food Collection System
+- Browse available food donations
+- View donor details
+- Navigate directly to pickup location
+- Mark food as collected
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### 👤 User Authentication
+- Secure Login & Signup
+- User profile management
+- Session persistence
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### ☁️ Cloud Storage
+- Store donation data securely
+- Real-time synchronization across devices
+- Image storage and retrieval
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## 🎯 Project Objective
 
-```bash
-npm run reset-project
-```
+Food wastage is a major global issue while many people struggle with hunger. Food Companion aims to bridge this gap by creating a platform where surplus food can be shared efficiently with those who need it.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 🚀 Key Benefits
 
-To learn more about developing your project with Expo, look at the following resources:
+- Reduce food wastage
+- Support needy communities
+- Enable quick food redistribution
+- Promote social responsibility
+- Improve local community engagement
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
+## 🛠 Tech Stack
 
-Join our community of developers creating universal apps.
+### Frontend
+- React Native
+- Expo
+- Expo Router
+- JavaScript
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### Backend
+- Firebase
+
+### Database
+- Firebase Firestore
+
+### Authentication
+- Firebase Authentication
+- AsyncStorage
+
+### Maps & Location
+- React Native Maps
+- Expo Location
+- Google Maps API
+
+### Notifications
+- Expo Notifications
+- Firebase Cloud Messaging (FCM)
